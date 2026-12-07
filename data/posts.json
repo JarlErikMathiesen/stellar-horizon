@@ -1,0 +1,2426 @@
+[
+ {
+  "id": 106,
+  "date": "2024-04-29T14:45:42",
+  "date_gmt": "2024-04-29T13:45:42",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=106"
+  },
+  "modified": "2024-05-10T23:12:06",
+  "modified_gmt": "2024-05-10T22:12:06",
+  "slug": "just-another-fill-post",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/29/just-another-fill-post/",
+  "title": {
+   "rendered": "Just another fill post"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque suscipit purus eu tempor pellentesque. Nulla non lectus mi. Morbi congue nunc nibh, nec mattis nulla dapibus sit amet. Ut bibendum in augue ac vehicula. Proin dignissim suscipit orci convallis hendrerit. Praesent venenatis odio tellus, at cursus tellus placerat eu. Vestibulum et ultricies sapien, a mollis purus. Nulla vitae velit diam. Nunc viverra rutrum elit, auctor pulvinar enim tincidunt sed. Proin porta libero nibh, et feugiat purus ultrices sed.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Duis vel est erat. Nulla sit amet velit est. Pellentesque vestibulum lectus lacinia, pharetra eros eu, tristique erat. Fusce vel arcu pharetra, ultrices odio eget, semper magna. Phasellus non dui ut diam sodales feugiat sit amet eu metus. Mauris tristique congue ex, ac cursus nisi interdum vel. Aenean ante leo, rhoncus eget molestie ac, egestas vel dui. Vivamus rutrum fermentum lectus, vitae ultricies est facilisis quis. Nunc imperdiet arcu nec tempus mattis. Nullam consectetur elementum magna, et aliquam est commodo eu.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Sed egestas placerat sapien, vitae fringilla erat tincidunt ac. Donec at ullamcorper est. Ut tempor aliquam mauris, sit amet aliquet eros lobortis vel. Aliquam sollicitudin posuere sollicitudin. Vestibulum a condimentum leo, at venenatis elit. Aenean id fermentum ligula. Vestibulum faucibus sodales tellus, sit amet placerat risus faucibus in. Morbi vehicula rutrum sodales. Nulla congue sodales dolor, non aliquet ligula suscipit nec.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ut ut aliquam urna. Integer rhoncus, nisi ac scelerisque rhoncus, magna tellus tristique sapien, eget posuere augue ipsum eget nulla. Nam vitae euismod nulla. Proin ornare malesuada diam, vestibulum ornare neque dignissim sit amet. Curabitur quis purus tempor risus vestibulum mollis ac a quam. Proin vulputate, quam a suscipit ullamcorper, lectus enim sagittis elit, et efficitur augue mi ut ipsum. Suspendisse est nunc, blandit et cursus vel, condimentum ut elit. Nulla feugiat felis in nunc vestibulum sollicitudin ut sed magna. Praesent vel metus eu tellus accumsan posuere. Nam sit amet ipsum ex. Duis at massa eget leo convallis rutrum a tempor mi. Ut ullamcorper nibh eleifend dui dapibus, a porta urna tempus.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque suscipit purus eu tempor pellentesque. Nulla non lectus mi. Morbi congue nunc nibh, nec mattis nulla dapibus sit amet. Ut bibendum in augue ac vehicula. Proin dignissim suscipit orci convallis hendrerit. Praesent venenatis odio tellus, at cursus tellus placerat eu. Vestibulum et ultricies sapien, a mollis [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   1
+  ],
+  "tags": [
+   22
+  ],
+  "class_list": [
+   "post-106",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-uncategorised",
+   "tag-image"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 1,
+      "link": "https://www.jarlerm.no/category/uncategorised/",
+      "name": "Uncategorized",
+      "slug": "uncategorised",
+      "taxonomy": "category"
+     }
+    ],
+    [
+     {
+      "id": 22,
+      "link": "https://www.jarlerm.no/tag/image/",
+      "name": "Image",
+      "slug": "image",
+      "taxonomy": "post_tag"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "id": 100,
+  "date": "2024-04-29T14:45:15",
+  "date_gmt": "2024-04-29T13:45:15",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=100"
+  },
+  "modified": "2024-04-29T14:45:15",
+  "modified_gmt": "2024-04-29T13:45:15",
+  "slug": "user-experience-and-filtering",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/29/user-experience-and-filtering/",
+  "title": {
+   "rendered": "User experience and filtering"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">I&#8217;m trying to think about the user experience and how to make the filtering button work properly. Right now the page loads 10 posts and you have to load more if you want to see all of them. When i click the filterButton it only filters the posts i have loaded while i want the button to filter the whole array, and then show only ten of the filtered posts. I understand that it uses the url with the pagination, but i&#8217;m uncertain of if there is a way to bypass this and add after filtering. </p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>I&#8217;m trying to think about the user experience and how to make the filtering button work properly. Right now the page loads 10 posts and you have to load more if you want to see all of them. When i click the filterButton it only filters the posts i have loaded while i want the [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   1
+  ],
+  "tags": [],
+  "class_list": [
+   "post-100",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-uncategorised"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 1,
+      "link": "https://www.jarlerm.no/category/uncategorised/",
+      "name": "Uncategorized",
+      "slug": "uncategorised",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 103,
+  "date": "2024-04-29T14:44:48",
+  "date_gmt": "2024-04-29T13:44:48",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=103"
+  },
+  "modified": "2024-05-07T20:11:55",
+  "modified_gmt": "2024-05-07T19:11:55",
+  "slug": "filling-up",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/29/filling-up/",
+  "title": {
+   "rendered": "Filling up"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque suscipit purus eu tempor pellentesque. Nulla non lectus mi. Morbi congue nunc nibh, nec mattis nulla dapibus sit amet. Ut bibendum in augue ac vehicula. Proin dignissim suscipit orci convallis hendrerit. Praesent venenatis odio tellus, at cursus tellus placerat eu. Vestibulum et ultricies sapien, a mollis purus. Nulla vitae velit diam. Nunc viverra rutrum elit, auctor pulvinar enim tincidunt sed. Proin porta libero nibh, et feugiat purus ultrices sed.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Duis vel est erat. Nulla sit amet velit est. Pellentesque vestibulum lectus lacinia, pharetra eros eu, tristique erat. Fusce vel arcu pharetra, ultrices odio eget, semper magna. Phasellus non dui ut diam sodales feugiat sit amet eu metus. Mauris tristique congue ex, ac cursus nisi interdum vel. Aenean ante leo, rhoncus eget molestie ac, egestas vel dui. Vivamus rutrum fermentum lectus, vitae ultricies est facilisis quis. Nunc imperdiet arcu nec tempus mattis. Nullam consectetur elementum magna, et aliquam est commodo eu.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Sed egestas placerat sapien, vitae fringilla erat tincidunt ac. Donec at ullamcorper est. Ut tempor aliquam mauris, sit amet aliquet eros lobortis vel. Aliquam sollicitudin posuere sollicitudin. Vestibulum a condimentum leo, at venenatis elit. Aenean id fermentum ligula. Vestibulum faucibus sodales tellus, sit amet placerat risus faucibus in. Morbi vehicula rutrum sodales. Nulla congue sodales dolor, non aliquet ligula suscipit nec.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ut ut aliquam urna. Integer rhoncus, nisi ac scelerisque rhoncus, magna tellus tristique sapien, eget posuere augue ipsum eget nulla. Nam vitae euismod nulla. Proin ornare malesuada diam, vestibulum ornare neque dignissim sit amet. Curabitur quis purus tempor risus vestibulum mollis ac a quam. Proin vulputate, quam a suscipit ullamcorper, lectus enim sagittis elit, et efficitur augue mi ut ipsum. Suspendisse est nunc, blandit et cursus vel, condimentum ut elit. Nulla feugiat felis in nunc vestibulum sollicitudin ut sed magna. Praesent vel metus eu tellus accumsan posuere. Nam sit amet ipsum ex. Duis at massa eget leo convallis rutrum a tempor mi. Ut ullamcorper nibh eleifend dui dapibus, a porta urna tempus.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque suscipit purus eu tempor pellentesque. Nulla non lectus mi. Morbi congue nunc nibh, nec mattis nulla dapibus sit amet. Ut bibendum in augue ac vehicula. Proin dignissim suscipit orci convallis hendrerit. Praesent venenatis odio tellus, at cursus tellus placerat eu. Vestibulum et ultricies sapien, a mollis [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 114,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   18
+  ],
+  "tags": [],
+  "class_list": [
+   "post-103",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "has-post-thumbnail",
+   "hentry",
+   "category-categories"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "/images/blog/PersonInSpaceSuitStructure.jpg",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "id": 114,
+     "date": "2024-05-07T20:11:16",
+     "slug": "personinspacesuitstructure",
+     "type": "attachment",
+     "link": "/images/blog/PersonInSpaceSuitStructure.jpg",
+     "title": {
+      "rendered": "PersonInSpaceSuitStructure"
+     },
+     "author": 3,
+     "featured_media": 0,
+     "jetpack_sharing_enabled": true,
+     "caption": {
+      "rendered": ""
+     },
+     "alt_text": "Person in spacesuit looking at structure",
+     "media_type": "image",
+     "mime_type": "image/jpeg",
+     "source_url": "/images/blog/PersonInSpaceSuitStructure.jpg"
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 18,
+      "link": "https://www.jarlerm.no/category/categories/",
+      "name": "categories",
+      "slug": "categories",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 98,
+  "date": "2024-04-28T17:01:24",
+  "date_gmt": "2024-04-28T16:01:24",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=98"
+  },
+  "modified": "2024-04-28T17:01:24",
+  "modified_gmt": "2024-04-28T16:01:24",
+  "slug": "and-another-filler-post",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/28/and-another-filler-post/",
+  "title": {
+   "rendered": "And another filler post"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">I need one more</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>I need one more</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   1
+  ],
+  "tags": [],
+  "class_list": [
+   "post-98",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-uncategorised"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 1,
+      "link": "https://www.jarlerm.no/category/uncategorised/",
+      "name": "Uncategorized",
+      "slug": "uncategorised",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 96,
+  "date": "2024-04-28T16:56:07",
+  "date_gmt": "2024-04-28T15:56:07",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=96"
+  },
+  "modified": "2024-04-28T16:56:07",
+  "modified_gmt": "2024-04-28T15:56:07",
+  "slug": "filler-post",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/28/filler-post/",
+  "title": {
+   "rendered": "Filler post"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">I just need an extra post to see how the Blogs page behaves while filtering on author</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>I just need an extra post to see how the Blogs page behaves while filtering on author</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   1
+  ],
+  "tags": [],
+  "class_list": [
+   "post-96",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-uncategorised"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 1,
+      "link": "https://www.jarlerm.no/category/uncategorised/",
+      "name": "Uncategorized",
+      "slug": "uncategorised",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 93,
+  "date": "2024-04-28T15:45:57",
+  "date_gmt": "2024-04-28T14:45:57",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=93"
+  },
+  "modified": "2024-04-28T15:45:57",
+  "modified_gmt": "2024-04-28T14:45:57",
+  "slug": "working-with-the-carousel-slider",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/28/working-with-the-carousel-slider/",
+  "title": {
+   "rendered": "Working with the carousel slider"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">Even though i managed to make the carousel slider function without to much hassle, there has been a lot of work to make it work as optimal as possible. When i first watched a video that showed how you could implement it, i decided against using the &#8220;getBoundingClientRect()&#8221;-method since i didn&#8217;t understand it yet. So as  placeholder i found a value  i inserted on scrollLeft to make the steps go smoothly. After returning to work on the responsitivity of the slider i quickly discovered that i had to use a variable that changed with the screen-size to make the posts align correctly. I also discovered that the value i got didn&#8217;t update after it loaded. If someone where to flip their phone or tablet it would mean the slider would get misaligned, and to make sure this didn&#8217;t  happen i made a function that updates the value the &#8220;handleScrolling()&#8221;- function uses when the user clicks the next or previous-buttons. The media-queries is set so the slider appears when the screen has a width of 700 pixels or more. At smaller screensizes the posts would have to be so small that they would be hard to see if they where in a slider and scrolling vertically is more practical.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Even though i managed to make the carousel slider function without to much hassle, there has been a lot of work to make it work as optimal as possible. When i first watched a video that showed how you could implement it, i decided against using the &#8220;getBoundingClientRect()&#8221;-method since i didn&#8217;t understand it yet. So [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   20,
+   19
+  ],
+  "tags": [],
+  "class_list": [
+   "post-93",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-css",
+   "category-javascript"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 20,
+      "link": "https://www.jarlerm.no/category/css/",
+      "name": "CSS",
+      "slug": "css",
+      "taxonomy": "category"
+     },
+     {
+      "id": 19,
+      "link": "https://www.jarlerm.no/category/javascript/",
+      "name": "Javascript",
+      "slug": "javascript",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 91,
+  "date": "2024-04-28T15:44:43",
+  "date_gmt": "2024-04-28T14:44:43",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=91"
+  },
+  "modified": "2024-04-28T15:44:43",
+  "modified_gmt": "2024-04-28T14:44:43",
+  "slug": "ideal-units-for-responsive-design-in-css",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/28/ideal-units-for-responsive-design-in-css/",
+  "title": {
+   "rendered": "Ideal units for responsive design in CSS"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">I&#8217;m still working on figuring out what units i should use in css to improve my code for responsive design. My approach thus far has been to use pixels, ems and flexbox, min-maxing along the height and width axis, and then using media-queries to change the layout at different screen-sizes. This does get the job done, but i think i could simplify my code if had a greater understanding of units and how i can use them in responsive design. Right now there are more pressing concerns i  need to adress to get the project done, but i will make a note of this as an area i should spend some time learning more about.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>I&#8217;m still working on figuring out what units i should use in css to improve my code for responsive design. My approach thus far has been to use pixels, ems and flexbox, min-maxing along the height and width axis, and then using media-queries to change the layout at different screen-sizes. This does get the job [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   20
+  ],
+  "tags": [],
+  "class_list": [
+   "post-91",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-css"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 20,
+      "link": "https://www.jarlerm.no/category/css/",
+      "name": "CSS",
+      "slug": "css",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 89,
+  "date": "2024-04-08T14:14:51",
+  "date_gmt": "2024-04-08T13:14:51",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=89"
+  },
+  "modified": "2024-04-08T14:14:51",
+  "modified_gmt": "2024-04-08T13:14:51",
+  "slug": "inserting-alt-text-and-other-problems",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/08/inserting-alt-text-and-other-problems/",
+  "title": {
+   "rendered": "Inserting Alt-text and other problems"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">I found out that i added an image- element on all blog-posts whether there was an image there or not. I want some posts to have an image but i dont think i should have to add one. To fix it i added an if-statement and it seemed to be running smoothly. But when i later was adding the alt-text there where more problems. The url i used for the image loaded the property and the value if there was one. If there was no value it didn&#8217;t load the image and it was all good. When i tried to load the alt-text i had to use &#8220;?_embed&#8221; to get the property, and the property itself was gone if there was no image. So i got a does not exist &#8211; error and the posts  without images wouldn&#8217;t load. I tried to insert the object property in the if-statement, but no luck. After a lot of trial and error it turned out that it turned out that it checks every level of the object hierarchy before moving on to the next. When i had written all the properties along the chain it finally worked!</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>I found out that i added an image- element on all blog-posts whether there was an image there or not. I want some posts to have an image but i dont think i should have to add one. To fix it i added an if-statement and it seemed to be running smoothly. But when i [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   17,
+   21,
+   19
+  ],
+  "tags": [],
+  "class_list": [
+   "post-89",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-api",
+   "category-image",
+   "category-javascript"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 17,
+      "link": "https://www.jarlerm.no/category/api/",
+      "name": "API",
+      "slug": "api",
+      "taxonomy": "category"
+     },
+     {
+      "id": 21,
+      "link": "https://www.jarlerm.no/category/image/",
+      "name": "image",
+      "slug": "image",
+      "taxonomy": "category"
+     },
+     {
+      "id": 19,
+      "link": "https://www.jarlerm.no/category/javascript/",
+      "name": "Javascript",
+      "slug": "javascript",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 86,
+  "date": "2024-04-08T13:40:42",
+  "date_gmt": "2024-04-08T12:40:42",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=86"
+  },
+  "modified": "2024-04-08T13:40:42",
+  "modified_gmt": "2024-04-08T12:40:42",
+  "slug": "post-limit-in-wordpress-api",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/08/post-limit-in-wordpress-api/",
+  "title": {
+   "rendered": "Post-limit in WordPress API"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">Turns out the default maximum posts you get form the wordpress API is ten. But it can be changed easily by adding &#8220;?per_page=20&#8221; if you want to increase it to 20 or a higher number up to a hundred. I also found out that to get the alt-text for your image you have to insert &#8220;?_embed&#8221; at the end of the url to get a hold of it. </p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Turns out the default maximum posts you get form the wordpress API is ten. But it can be changed easily by adding &#8220;?per_page=20&#8221; if you want to increase it to 20 or a higher number up to a hundred. I also found out that to get the alt-text for your image you have to insert [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   17,
+   21
+  ],
+  "tags": [],
+  "class_list": [
+   "post-86",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-api",
+   "category-image"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 17,
+      "link": "https://www.jarlerm.no/category/api/",
+      "name": "API",
+      "slug": "api",
+      "taxonomy": "category"
+     },
+     {
+      "id": 21,
+      "link": "https://www.jarlerm.no/category/image/",
+      "name": "image",
+      "slug": "image",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 83,
+  "date": "2024-04-02T19:54:48",
+  "date_gmt": "2024-04-02T18:54:48",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=83"
+  },
+  "modified": "2024-05-11T19:34:27",
+  "modified_gmt": "2024-05-11T18:34:27",
+  "slug": "the-modal-works",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/02/the-modal-works/",
+  "title": {
+   "rendered": "The modal works!"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">I&#8217;m making good progress, fixing the modal took way shorter time than i thought. So i&#8217;m making a new post with another image to check if it works correctly. It shouldn&#8217;t be a problem, but let&#8217;s test how it goes. I can change the alt text here, wich means i can get it from the API and put it in the HTML from there. I should do that with all the pictures i upload.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>I&#8217;m making good progress, fixing the modal took way shorter time than i thought. So i&#8217;m making a new post with another image to check if it works correctly. It shouldn&#8217;t be a problem, but let&#8217;s test how it goes. I can change the alt text here, wich means i can get it from the [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 126,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   17,
+   21,
+   19
+  ],
+  "tags": [
+   22
+  ],
+  "class_list": [
+   "post-83",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "has-post-thumbnail",
+   "hentry",
+   "category-api",
+   "category-image",
+   "category-javascript",
+   "tag-image"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "/images/blog/BurningWreck.jpg",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "id": 126,
+     "date": "2024-05-11T19:32:21",
+     "slug": "burningwreck",
+     "type": "attachment",
+     "link": "/images/blog/BurningWreck.jpg",
+     "title": {
+      "rendered": "BurningWreck"
+     },
+     "author": 3,
+     "featured_media": 0,
+     "jetpack_sharing_enabled": true,
+     "caption": {
+      "rendered": ""
+     },
+     "alt_text": "Burning wreck of space craft",
+     "media_type": "image",
+     "mime_type": "image/jpeg",
+     "source_url": "/images/blog/BurningWreck.jpg"
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 17,
+      "link": "https://www.jarlerm.no/category/api/",
+      "name": "API",
+      "slug": "api",
+      "taxonomy": "category"
+     },
+     {
+      "id": 21,
+      "link": "https://www.jarlerm.no/category/image/",
+      "name": "image",
+      "slug": "image",
+      "taxonomy": "category"
+     },
+     {
+      "id": 19,
+      "link": "https://www.jarlerm.no/category/javascript/",
+      "name": "Javascript",
+      "slug": "javascript",
+      "taxonomy": "category"
+     }
+    ],
+    [
+     {
+      "id": 22,
+      "link": "https://www.jarlerm.no/tag/image/",
+      "name": "Image",
+      "slug": "image",
+      "taxonomy": "post_tag"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "id": 80,
+  "date": "2024-04-01T19:51:51",
+  "date_gmt": "2024-04-01T18:51:51",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=80"
+  },
+  "modified": "2024-05-11T19:34:04",
+  "modified_gmt": "2024-05-11T18:34:04",
+  "slug": "inserting-an-image",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/01/inserting-an-image/",
+  "title": {
+   "rendered": "Inserting an Image"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">I&#8217;m going to try inserting an image. it should be relatively easy to fetch it from the API, but it&#8217;s better to get it done and find out. Often there is unforseen problems with the things that seems simple, and somteimes what seems hard is easier than you believe at first. </p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>I&#8217;m going to try inserting an image. it should be relatively easy to fetch it from the API, but it&#8217;s better to get it done and find out. Often there is unforseen problems with the things that seems simple, and somteimes what seems hard is easier than you believe at first.</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 122,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   17,
+   21
+  ],
+  "tags": [],
+  "class_list": [
+   "post-80",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "has-post-thumbnail",
+   "hentry",
+   "category-api",
+   "category-image"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "/images/blog/SovereignCollective2.jpg",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "id": 122,
+     "date": "2024-05-11T19:06:02",
+     "slug": "sovereigncollective2",
+     "type": "attachment",
+     "link": "/images/blog/SovereignCollective2.jpg",
+     "title": {
+      "rendered": "SovereignCollective2"
+     },
+     "author": 3,
+     "featured_media": 0,
+     "jetpack_sharing_enabled": true,
+     "caption": {
+      "rendered": ""
+     },
+     "alt_text": "Three agents of the Sovereign Collective",
+     "media_type": "image",
+     "mime_type": "image/jpeg",
+     "source_url": "/images/blog/SovereignCollective2.jpg"
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 17,
+      "link": "https://www.jarlerm.no/category/api/",
+      "name": "API",
+      "slug": "api",
+      "taxonomy": "category"
+     },
+     {
+      "id": 21,
+      "link": "https://www.jarlerm.no/category/image/",
+      "name": "image",
+      "slug": "image",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 78,
+  "date": "2024-04-01T16:31:31",
+  "date_gmt": "2024-04-01T15:31:31",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=78"
+  },
+  "modified": "2024-04-01T16:31:31",
+  "modified_gmt": "2024-04-01T15:31:31",
+  "slug": "problems-loading-the-api",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/01/problems-loading-the-api/",
+  "title": {
+   "rendered": "Problems loading the API"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">There has been some trouble loading the API the last hours. I hadn&#8217;t changed anything that i could remember, so i stressed out a bit at first. Could i have deleted some code without noticing it? It seems that there is some problems with the wordpress, and it works fine now, but it did remind me that i should make a proper error handling message for situations like these. </p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>There has been some trouble loading the API the last hours. I hadn&#8217;t changed anything that i could remember, so i stressed out a bit at first. Could i have deleted some code without noticing it? It seems that there is some problems with the wordpress, and it works fine now, but it did remind [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   17,
+   16,
+   19
+  ],
+  "tags": [],
+  "class_list": [
+   "post-78",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-api",
+   "category-async-function",
+   "category-javascript"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 17,
+      "link": "https://www.jarlerm.no/category/api/",
+      "name": "API",
+      "slug": "api",
+      "taxonomy": "category"
+     },
+     {
+      "id": 16,
+      "link": "https://www.jarlerm.no/category/async-function/",
+      "name": "Async function",
+      "slug": "async-function",
+      "taxonomy": "category"
+     },
+     {
+      "id": 19,
+      "link": "https://www.jarlerm.no/category/javascript/",
+      "name": "Javascript",
+      "slug": "javascript",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 76,
+  "date": "2024-04-01T16:21:32",
+  "date_gmt": "2024-04-01T15:21:32",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=76"
+  },
+  "modified": "2024-04-01T16:21:32",
+  "modified_gmt": "2024-04-01T15:21:32",
+  "slug": "the-validation-on-the-contacts-page-works",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/04/01/the-validation-on-the-contacts-page-works/",
+  "title": {
+   "rendered": "The validation on the Contacts-page works!"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">Yes, i know i was supposed to fix the modal image on the blog-page. But i have to find images and put them into the posts before i can start. Should i put images into all the posts or some of them? I thought it was better to do the contacts since it had to be done, and i could just start on it at once. I did some styling when i was done coding the java to, so i am almost finished with that page. I&#8217;ll probably find something to change about it later, but it&#8217;s  more finished than any of the other pages at the moment.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Yes, i know i was supposed to fix the modal image on the blog-page. But i have to find images and put them into the posts before i can start. Should i put images into all the posts or some of them? I thought it was better to do the contacts since it had to [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   20,
+   19
+  ],
+  "tags": [],
+  "class_list": [
+   "post-76",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-css",
+   "category-javascript"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 20,
+      "link": "https://www.jarlerm.no/category/css/",
+      "name": "CSS",
+      "slug": "css",
+      "taxonomy": "category"
+     },
+     {
+      "id": 19,
+      "link": "https://www.jarlerm.no/category/javascript/",
+      "name": "Javascript",
+      "slug": "javascript",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 70,
+  "date": "2024-03-29T20:47:00",
+  "date_gmt": "2024-03-29T20:47:00",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=70"
+  },
+  "modified": "2024-03-29T20:47:00",
+  "modified_gmt": "2024-03-29T20:47:00",
+  "slug": "the-blog-post-page-works",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/03/29/the-blog-post-page-works/",
+  "title": {
+   "rendered": "The blog-post page works"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">Managed to link the pages so that you now get to the correct individual blog when you click on one of the blogs on the blogs page. Next thing should be to look into how i can make an image with a modal, but i might have to do some styling first.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Managed to link the pages so that you now get to the correct individual blog when you click on one of the blogs on the blogs page. Next thing should be to look into how i can make an image with a modal, but i might have to do some styling first.</p>\n",
+   "protected": false
+  },
+  "author": 3,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   17,
+   19
+  ],
+  "tags": [],
+  "class_list": [
+   "post-70",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-api",
+   "category-javascript"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 3,
+     "name": "Jarl Erik Mathiesen",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/jarl-erik/",
+     "slug": "jarl-erik",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/d8d6ddb8522a9041eca7bf6d79a7db23891882b1de7a9b8271dc9c90d17b63a2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 17,
+      "link": "https://www.jarlerm.no/category/api/",
+      "name": "API",
+      "slug": "api",
+      "taxonomy": "category"
+     },
+     {
+      "id": 19,
+      "link": "https://www.jarlerm.no/category/javascript/",
+      "name": "Javascript",
+      "slug": "javascript",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 67,
+  "date": "2024-03-19T18:48:39",
+  "date_gmt": "2024-03-19T18:48:39",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=67"
+  },
+  "modified": "2024-03-19T18:48:39",
+  "modified_gmt": "2024-03-19T18:48:39",
+  "slug": "categories-and-tags",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/03/19/categories-and-tags/",
+  "title": {
+   "rendered": "Categories and tags"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">I should probably start labeling this posts. I might wanna try to introduce filtering and then they need to have something to filter them by. </p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>I should probably start labeling this posts. I might wanna try to introduce filtering and then they need to have something to filter them by.</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   18
+  ],
+  "tags": [],
+  "class_list": [
+   "post-67",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-categories"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 1,
+     "name": "Admin",
+     "url": "https://www.jarlerm.no",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/admin/",
+     "slug": "admin",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "{\"products\":1}",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 18,
+      "link": "https://www.jarlerm.no/category/categories/",
+      "name": "categories",
+      "slug": "categories",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 65,
+  "date": "2024-03-19T18:43:59",
+  "date_gmt": "2024-03-19T18:43:59",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=65"
+  },
+  "modified": "2024-03-19T18:44:37",
+  "modified_gmt": "2024-03-19T18:44:37",
+  "slug": "importing-the-api-from-a-module",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/03/19/importing-the-api-from-a-module/",
+  "title": {
+   "rendered": "Importing the API from a module"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">It took some work, but i finally managed to put the async function &#8220;getBlogPosts&#8221;  in a module that i can import in the different Javascript-files i want to load. I still have to use a async function to &#8220;release it from it&#8217;s promise&#8221;, but every line of code i don&#8217;t have to repeat is a win. The CSS isn&#8217;t finished for  any of the pages, but i have made the basics and will focus on making sure the javascript works properly before i continue withe the styling. So the next objective is to make sure  &#8220;The content of the blog specific page should be dynamically built using a query string parameter based on whatever link the user clicked. The title of the blog specific page should change based on the blog that has been clicked on e.g. “My Blog | An Article I Wrote”. After that i need to figure out if i want to use images on the post, and make a modal as stated in the assignment.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>It took some work, but i finally managed to put the async function &#8220;getBlogPosts&#8221; in a module that i can import in the different Javascript-files i want to load. I still have to use a async function to &#8220;release it from it&#8217;s promise&#8221;, but every line of code i don&#8217;t have to repeat is a [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   17,
+   16,
+   1
+  ],
+  "tags": [],
+  "class_list": [
+   "post-65",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-api",
+   "category-async-function",
+   "category-uncategorised"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 1,
+     "name": "Admin",
+     "url": "https://www.jarlerm.no",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/admin/",
+     "slug": "admin",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "{\"products\":1}",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 17,
+      "link": "https://www.jarlerm.no/category/api/",
+      "name": "API",
+      "slug": "api",
+      "taxonomy": "category"
+     },
+     {
+      "id": 16,
+      "link": "https://www.jarlerm.no/category/async-function/",
+      "name": "Async function",
+      "slug": "async-function",
+      "taxonomy": "category"
+     },
+     {
+      "id": 1,
+      "link": "https://www.jarlerm.no/category/uncategorised/",
+      "name": "Uncategorized",
+      "slug": "uncategorised",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 62,
+  "date": "2024-03-18T15:34:14",
+  "date_gmt": "2024-03-18T15:34:14",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=62"
+  },
+  "modified": "2024-03-18T15:34:14",
+  "modified_gmt": "2024-03-18T15:34:14",
+  "slug": "it-worked-the-slider-slides",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/03/18/it-worked-the-slider-slides/",
+  "title": {
+   "rendered": "It worked! The slider slides!"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">I got it it to work! it&#8217;s not optimal yet, i will have to make adjustments so that post are centered. But when i press the arrow buttons, the posts move the way they are supposed to, so the progress is real. I originallt used &#8220;display: grid&#8221; on the blog-container, but i deleted it and added &#8220;overflow: hidden&#8221;, so that the posts would disappear of the page instead.  </p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>I got it it to work! it&#8217;s not optimal yet, i will have to make adjustments so that post are centered. But when i press the arrow buttons, the posts move the way they are supposed to, so the progress is real. I originallt used &#8220;display: grid&#8221; on the blog-container, but i deleted it and [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   1
+  ],
+  "tags": [],
+  "class_list": [
+   "post-62",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-uncategorised"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 1,
+     "name": "Admin",
+     "url": "https://www.jarlerm.no",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/admin/",
+     "slug": "admin",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "{\"products\":1}",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 1,
+      "link": "https://www.jarlerm.no/category/uncategorised/",
+      "name": "Uncategorized",
+      "slug": "uncategorised",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 60,
+  "date": "2024-03-17T08:56:08",
+  "date_gmt": "2024-03-17T08:56:08",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=60"
+  },
+  "modified": "2024-05-11T19:35:33",
+  "modified_gmt": "2024-05-11T18:35:33",
+  "slug": "slider-carousel",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/03/17/slider-carousel/",
+  "title": {
+   "rendered": "Slider carousel"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">i&#8217;ve been looking at youtubevideos and reading about how to make a slider carousel. It seems using the scrollLeft method on an element can work. It does&#8217;nt seem like there is a scrollRight and that you use + or &#8211; to change directions of the scroll. I should finish the card design in css before i start working on this, but i&#8217;m really intersted in seeing how i can get it to work. A few more posts will give me more to work with though. I might put some &#8220;lorem ipsum&#8221; text at the bottom to increase the size a bit if it is needed. I can&#8217;t remember if there was any minimum length for posts requirement on the assignment.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>i&#8217;ve been looking at youtubevideos and reading about how to make a slider carousel. It seems using the scrollLeft method on an element can work. It does&#8217;nt seem like there is a scrollRight and that you use + or &#8211; to change directions of the scroll. I should finish the card design in css before [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 4,
+  "featured_media": 119,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   21,
+   1
+  ],
+  "tags": [],
+  "class_list": [
+   "post-60",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "has-post-thumbnail",
+   "hentry",
+   "category-image",
+   "category-uncategorised"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "/images/blog/Corridor.jpg",
+  "_embedded": {
+   "author": [
+    {
+     "id": 4,
+     "name": "Seraphina Voidborn",
+     "url": "",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/captain-seraphina-voidwalker/",
+     "slug": "captain-seraphina-voidwalker",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/518182c6cccb974f3077f7746c68b6569c8bd7c163957191b20ffe1b27a63cec?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/518182c6cccb974f3077f7746c68b6569c8bd7c163957191b20ffe1b27a63cec?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/518182c6cccb974f3077f7746c68b6569c8bd7c163957191b20ffe1b27a63cec?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "id": 119,
+     "date": "2024-05-11T19:05:57",
+     "slug": "corridor",
+     "type": "attachment",
+     "link": "/images/blog/Corridor.jpg",
+     "title": {
+      "rendered": "Corridor"
+     },
+     "author": 3,
+     "featured_media": 0,
+     "jetpack_sharing_enabled": true,
+     "caption": {
+      "rendered": ""
+     },
+     "alt_text": "Corridor inside space base",
+     "media_type": "image",
+     "mime_type": "image/jpeg",
+     "source_url": "/images/blog/Corridor.jpg"
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 21,
+      "link": "https://www.jarlerm.no/category/image/",
+      "name": "image",
+      "slug": "image",
+      "taxonomy": "category"
+     },
+     {
+      "id": 1,
+      "link": "https://www.jarlerm.no/category/uncategorised/",
+      "name": "Uncategorized",
+      "slug": "uncategorised",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 57,
+  "date": "2024-03-16T16:49:08",
+  "date_gmt": "2024-03-16T16:49:08",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=57"
+  },
+  "modified": "2024-03-18T15:33:38",
+  "modified_gmt": "2024-03-18T15:33:38",
+  "slug": "in-the-nav-bar",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/03/16/in-the-nav-bar/",
+  "title": {
+   "rendered": "&#8220;Unordered list&#8221; in the nav-bar?"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">I have started coding the header for the design. I&#8217;m not completely happy with the design as it is, but i have to make sacrifices between what i am capable of coding, what is desirable from a design perspective and the time frame i have for this project. Last time i also learned new things while coding, and could improve on the design in that way. But now i&#8217;ve run up against the question of wether i should use list formatting inside the nav-bar. The video from noroff seemed ambigous and on the forums i read there where no clear answers. but i did learn that i can use &#8220;role=&#8221;navigation&#8221; in the &lt;nav>-tag to make it easier for screenreaders so i will adopt this.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>I have started coding the header for the design. I&#8217;m not completely happy with the design as it is, but i have to make sacrifices between what i am capable of coding, what is desirable from a design perspective and the time frame i have for this project. Last time i also learned new things [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   1
+  ],
+  "tags": [],
+  "class_list": [
+   "post-57",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-uncategorised"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 1,
+     "name": "Admin",
+     "url": "https://www.jarlerm.no",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/admin/",
+     "slug": "admin",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "{\"products\":1}",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 1,
+      "link": "https://www.jarlerm.no/category/uncategorised/",
+      "name": "Uncategorized",
+      "slug": "uncategorised",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 54,
+  "date": "2024-03-12T08:10:57",
+  "date_gmt": "2024-03-12T08:10:57",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=54"
+  },
+  "modified": "2024-03-12T08:10:57",
+  "modified_gmt": "2024-03-12T08:10:57",
+  "slug": "getting-started",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/03/12/getting-started/",
+  "title": {
+   "rendered": "Getting started"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">I started the design process last week and have made some progress. I have scheduled to work on the design before i start working with the code and calling the API to get the blog posts from my wordpress-site on my trelloboard. But i will also experiment to make sure i remember how to call the correct API. The last time i used it, our assignment was calling up products from the webstore. On this assignment i need to find and query the correct endpoint in the JSON to retrieve blogposts. So i will make a few posts so i have something to work with. </p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>I started the design process last week and have made some progress. I have scheduled to work on the design before i start working with the code and calling the API to get the blog posts from my wordpress-site on my trelloboard. But i will also experiment to make sure i remember how to call [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   1
+  ],
+  "tags": [],
+  "class_list": [
+   "post-54",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-uncategorised"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 1,
+     "name": "Admin",
+     "url": "https://www.jarlerm.no",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/admin/",
+     "slug": "admin",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "{\"products\":1}",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 1,
+      "link": "https://www.jarlerm.no/category/uncategorised/",
+      "name": "Uncategorized",
+      "slug": "uncategorised",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ },
+ {
+  "id": 1,
+  "date": "2024-02-09T11:54:45",
+  "date_gmt": "2024-02-09T11:54:45",
+  "guid": {
+   "rendered": "https://www.jarlerm.no/?p=1"
+  },
+  "modified": "2024-02-09T11:54:45",
+  "modified_gmt": "2024-02-09T11:54:45",
+  "slug": "hello-world",
+  "status": "publish",
+  "type": "post",
+  "link": "https://www.jarlerm.no/2024/02/09/hello-world/",
+  "title": {
+   "rendered": "Hello world!"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">Welcome to WordPress. This is your first post. Edit or delete it, then start writing!</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Welcome to WordPress. This is your first post. Edit or delete it, then start writing!</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "_oct_exclude_from_cache": false,
+   "footnotes": ""
+  },
+  "categories": [
+   1
+  ],
+  "tags": [],
+  "class_list": [
+   "post-1",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "hentry",
+   "category-uncategorised"
+  ],
+  "jetpack_sharing_enabled": true,
+  "jetpack_featured_media_url": "",
+  "_embedded": {
+   "author": [
+    {
+     "id": 1,
+     "name": "Admin",
+     "url": "https://www.jarlerm.no",
+     "description": "",
+     "link": "https://www.jarlerm.no/author/admin/",
+     "slug": "admin",
+     "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/06cb0541633c60b83c70c9ca52801575ca8a7c2b879d658eae31194e654354d2?s=96&d=mm&r=g"
+     },
+     "is_super_admin": false,
+     "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "wc_payments_overview_inbox_last_read": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "{\"products\":1}",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": ""
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 1,
+      "link": "https://www.jarlerm.no/category/uncategorised/",
+      "name": "Uncategorized",
+      "slug": "uncategorised",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ }
+]
